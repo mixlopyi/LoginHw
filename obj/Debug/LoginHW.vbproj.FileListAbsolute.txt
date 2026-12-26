@@ -1,0 +1,15 @@
+C:\Users\تقي الدين الخطيب\source\repos\LoginHW\LoginHW\obj\Debug\LoginHW.vbproj.AssemblyReference.cache
+C:\Users\تقي الدين الخطيب\source\repos\LoginHW\LoginHW\obj\Debug\LoginHW.Resources.resources
+C:\Users\تقي الدين الخطيب\source\repos\LoginHW\LoginHW\obj\Debug\LoginHW.vbproj.GenerateResource.cache
+C:\Users\تقي الدين الخطيب\source\repos\LoginHW\LoginHW\obj\Debug\LoginHW.vbproj.CoreCompileInputs.cache
+C:\Users\تقي الدين الخطيب\source\repos\LoginHW\LoginHW\bin\Debug\LoginHW.exe.config
+C:\Users\تقي الدين الخطيب\source\repos\LoginHW\LoginHW\bin\Debug\LoginHW.exe
+C:\Users\تقي الدين الخطيب\source\repos\LoginHW\LoginHW\bin\Debug\LoginHW.pdb
+C:\Users\تقي الدين الخطيب\source\repos\LoginHW\LoginHW\bin\Debug\LoginHW.xml
+C:\Users\تقي الدين الخطيب\source\repos\LoginHW\LoginHW\obj\Debug\LoginHW.frmHome.resources
+C:\Users\تقي الدين الخطيب\source\repos\LoginHW\LoginHW\obj\Debug\LoginHW.exe
+C:\Users\تقي الدين الخطيب\source\repos\LoginHW\LoginHW\obj\Debug\LoginHW.xml
+C:\Users\تقي الدين الخطيب\source\repos\LoginHW\LoginHW\obj\Debug\LoginHW.pdb
+C:\Users\تقي الدين الخطيب\source\repos\LoginHW\LoginHW\obj\Debug\LoginHW.Main.resources
+C:\Users\تقي الدين الخطيب\source\repos\LoginHW\LoginHW\obj\Debug\LoginHW.Login.resources
+C:\Users\تقي الدين الخطيب\source\repos\LoginHW\LoginHW\obj\Debug\LoginHW.confirmUserInfo.resources
